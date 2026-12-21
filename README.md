@@ -10,7 +10,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi,+It's+Abhishek;Backend+Developer;Problem+Solver" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi,+It's+Govind;Full Stack+Developer;Problem+Solver" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 🎓 Pursuing my Bachelor's Degree in <b>Computer Science</b> <br>
 💻 Passionate about <b>Full Stack Development</b> <br>
 ⚙️ Experienced with <b>React, Node.js & Express</b> <br>
- I Love doing <b>Competitive Programming</b> <br>
+ I Love doing <b>Coding</b> <br>
  Rated <b>3⭐ on CodeChef and Knight on <b>Leetcode</b>
 </p>
 
