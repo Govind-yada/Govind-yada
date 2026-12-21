@@ -78,9 +78,9 @@
 
 <p align="center">
   <a href="https://www.codechef.com/users/govind76kumar">
-    <img src="https://img.shields.io/badge/Codeforces-Specialist-22c55e?style=for-the-badge&logo=codeforces"/>
+    <img src="https://img.shields.io/badge/CodeChef-3_Star-brown?style=for-the-badge&logo=codechef"/>
   </a>
   <a href="https://leetcode.com/u/govind_kumar-1234/">
-    <img src="https://img.shields.io/badge/CodeChef-3_Star-brown?style=for-the-badge&logo=codechef"/>
+    <img src="https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode"/>
   </a>
 </p>
