@@ -10,7 +10,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi,+It's+Govind;Full Stack+Developer;Problem+Solver" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Govind;Full+Stack+Developer;Problem+Solver" />
 </p>
 
 <p align="center">
